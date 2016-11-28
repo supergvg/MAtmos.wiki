@@ -1,6 +1,4 @@
-<a href='https://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1274487-matmos-r26-environmental-sound-atmosphere'>![MAtmos](https://ha3.eu/public/mc-mods/branding/matmos.png)</a>
-
----
+# [MAtmos](https://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1274487-matmos-r26-environmental-sound-atmosphere)
 
 ### Installation Instructions
 1. Download and install LiteLoader for the version of Minecraft you wish to play on. [Liteloader website.](http://www.liteloader.com/)
